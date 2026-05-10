@@ -110,8 +110,9 @@ main {
 }
 
 #servicios {
-  max-width: 1000px;
-  margin: 0 auto;
+  width: 90%;
+  max-width: 1500px;
+  margin: 100px auto
 }
 
 #servicios h2 {
@@ -151,8 +152,9 @@ footer {
 }
 
 #trabajos {
-  max-width: 1000px;
-  margin: 80px auto 0;
+  width: 90%;
+  max-width: 1500px;
+  margin: 100px auto
 }
 
 #trabajos h2 {
@@ -297,7 +299,11 @@ footer {
     background-size: cover;
     background-position: center;
   }
-
+  
+  #trabajos {
+  margin: 60px auto 0;
+  }
+  
   #servicios h2,
   #trabajos h2,
   #contacto h2 {
